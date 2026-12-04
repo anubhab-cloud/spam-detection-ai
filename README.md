@@ -24,13 +24,11 @@ The project reports **97.67% accuracy** on its evaluation. Treat this as a datas
 1. Clone this repository.
 2. Create and activate a virtual environment.
 3. Install the dependencies listed in `requirements.txt`.
-4. Start the Streamlit application with:
+4. Start the Streamlit application from the repository root:
 
 ```bash
 streamlit run app.py
 ```
-
-If your entry-point filename differs, use the actual Streamlit script in the repository.
 
 ## Model artifacts
 
